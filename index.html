@@ -166,7 +166,7 @@ section{scroll-margin-top:76px}
 @media (max-width:720px){.figure-box{aspect-ratio:16/10}}
 
 /* journey */
-.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 18px}
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 18px}
 .path li{position:relative}
 .path li:not(:last-child)::after{content:"";position:absolute;top:8px;left:24px;right:-12px;height:1px;background:var(--quiet)}
 .path li.to-switch::after{background:var(--rose);height:2px;top:7.5px}
@@ -287,7 +287,7 @@ section{scroll-margin-top:76px}
       </div>
 
       <dl class="facts">
-        <div><dt>Currently</dt><dd>Researcher at the University of Bern, on heart-related research</dd></div>
+
         <div><dt>Research lab</dt><dd>Research assistant at NORC Lab, Amirkabir University, with Prof. Mehdi Ghatee, since 2025</dd></div>
         <div><dt>Teaching</dt><dd>Fall 2026: Head TA for graduate Deep Learning; TA for Artificial Intelligence and Data Mining</dd></div>
         <div><dt>Education</dt><dd>B.Sc. Computer Science, Amirkabir University of Technology, 2023–2026, GPA 18.71/20</dd></div>
@@ -366,7 +366,7 @@ section{scroll-margin-top:76px}
     <section class="block" id="journey" aria-labelledby="journey-title">
       <div class="block-head">
         <h2 id="journey-title">How I got here</h2>
-        <p>From petroleum engineering to computer science, and on to medicine.</p>
+        <p>From petroleum engineering to computer science and AI research.</p>
       </div>
 
       <ol class="path" id="path">
@@ -375,7 +375,7 @@ section{scroll-margin-top:76px}
         <li><button class="step" type="button"><span class="dot"></span><span class="year">2024</span><span class="label">Data and AI community</span></button></li>
         <li><button class="step" type="button"><span class="dot"></span><span class="year">2025</span><span class="label">Research at NORC Lab</span></button></li>
         <li><button class="step" type="button"><span class="dot"></span><span class="year">2025–26</span><span class="label">Papers and teaching</span></button></li>
-        <li><button class="step" type="button"><span class="dot"></span><span class="year">Now</span><span class="label">University of Bern</span></button></li>
+
       </ol>
 
       <div class="story" id="story" aria-live="polite">
@@ -455,7 +455,7 @@ section{scroll-margin-top:76px}
     explain: { x: 318, y: 92,  label: "Explainable ML", side: "r", note: "Every engineered feature in the lithofacies model stays traceable to the causal graph.", go: "#work-lithology", goText: "See the paper" },
     data:    { x: 112, y: 214, label: "Data-centric ML", side: "r", note: "A leakage-free benchmark and diffusion-generated training data for pothole segmentation.", go: "#work-pothole", goText: "See the paper" },
     vision:  { x: 292, y: 262, label: "Computer vision", side: "r", note: "Segmenting water-filled potholes in conditions the model has never seen.", go: "#work-pothole", goText: "See the paper" },
-    medicine:{ x: 140, y: 364, label: "Computational medicine", side: "r", note: "My current heart-related research at the University of Bern.", go: "journey", goText: "See my path" },
+    medicine:{ x: 140, y: 364, label: "Computational medicine", side: "r", note: "An area I am interested in exploring: applying machine learning to medical and biomedical questions.", go: "journey", goText: "See my path" },
     mind:    { x: 440, y: 178, label: "Human cognition", side: "t", future: true, note: "Where I’m heading: how artificial and human intelligence can inform each other.", go: "about", goText: "Read why" }
   };
   const edges = [["causal","explain"],["causal","data"],["explain","vision"],["data","vision"],["data","medicine"],["vision","medicine"],["explain","mind",1],["vision","mind",1]];
@@ -534,10 +534,7 @@ section{scroll-margin-top:76px}
       list: ["Research assistant, NORC Lab", "Supervised by Prof. Mehdi Ghatee", "Causal ML and computer vision"] },
     { when: "2025–2026", title: "Papers and teaching",
       text: "The lab work became two papers: causally informed lithofacies classification and robust pothole segmentation. A systematic review is in preparation. Alongside the research, I taught and mentored students in four AI courses.",
-      list: ["IBAAIDS 2026 paper", "Under review at Neural Computing and Applications", "Systematic review on LLMs in oil and gas, in preparation", "B.Sc. thesis graded 20/20", "Head TA for graduate Deep Learning; TA for AI, Data Mining and Image Processing"] },
-    { when: "Now", title: "Into medicine",
-      text: "I now work on heart-related research at the University of Bern. It is the same reason I chose computer science: using computation to explore meaningful questions across fields.",
-      list: ["Researcher, University of Bern", "Heart-related research", "Growing interest in intelligence and cognition"] }
+      list: ["IBAAIDS 2026 paper", "Under review at Neural Computing and Applications", "Systematic review on LLMs in oil and gas, in preparation", "B.Sc. thesis graded 20/20", "Head TA for graduate Deep Learning; TA for AI, Data Mining and Image Processing"] }
   ];
   const steps = [...document.querySelectorAll("#path .step")];
   const story = document.getElementById("story");
